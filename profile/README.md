@@ -14,6 +14,12 @@
   <img alt="VRChat Ecosystem" src="https://img.shields.io/badge/VRChat-Ecosystem-0e8a16?style=flat-square" />
 </p>
 
+<p align="center">
+  <img alt="it's a-feature" src="https://img.shields.io/badge/it%27s-a--feature-97ca00" />
+  <img alt="not a bug" src="https://img.shields.io/badge/not-a%20bug-97ca00" />
+  <img alt="works on my machine" src="https://img.shields.io/badge/works%20on-my%20machine-97ca00" />
+</p>
+
 ---
 
 ### 关于我们 · About
