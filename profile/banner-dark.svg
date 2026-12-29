@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none" role="img" aria-label="VRChat-Studio Banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111722"/>
+      <stop offset="100%" stop-color="#141826"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 90) rotate(135) scale(360 220)">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#a371f7" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 210) rotate(180) scale(260 150)">
+      <stop offset="0%" stop-color="#f778ba" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="64" y1="0" x2="460" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="55%" stop-color="#a371f7"/>
+      <stop offset="100%" stop-color="#f778ba" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="prismStroke" x1="830" y1="45" x2="1130" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#a371f7" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#f778ba" stop-opacity="0.85"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#30363d" stroke-opacity="0.28" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="0.5" y="0.5" width="1199" height="259" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#grid)"/>
+    <rect width="1200" height="260" fill="url(#glowA)"/>
+    <rect width="1200" height="260" fill="url(#glowB)"/>
+
+    <!-- Geometric shader/signal graphic on the right -->
+    <g transform="translate(835, 34)">
+      <polygon points="155,14 268,78 268,162 155,204 42,162 42,78" fill="#161b22" fill-opacity="0.55" stroke="url(#prismStroke)" stroke-width="1.5"/>
+      <polygon points="155,44 232,88 232,146 155,176 78,146 78,88" fill="none" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="1.2"/>
+      <line x1="155" y1="14" x2="155" y2="204" stroke="#8b949e" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="42" y1="78" x2="268" y2="162" stroke="#8b949e" stroke-opacity="0.22" stroke-width="1"/>
+      <line x1="268" y1="78" x2="42" y2="162" stroke="#8b949e" stroke-opacity="0.22" stroke-width="1"/>
+      <!-- Signal waveform -->
+      <path d="M 10,118 C 52,118 68,86 105,86 C 142,86 150,148 188,148 C 226,148 242,100 302,100" fill="none" stroke="url(#prismStroke)" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="155" cy="14" r="3.5" fill="#58a6ff"/>
+      <circle cx="268" cy="78" r="3.5" fill="#a371f7"/>
+      <circle cx="268" cy="162" r="3.5" fill="#f778ba"/>
+      <circle cx="42" cy="162" r="3.5" fill="#58a6ff"/>
+      <circle cx="155" cy="112" r="5" fill="#e6edf3" fill-opacity="0.9"/>
+    </g>
+
+    <!-- Left typography block -->
+    <text x="64" y="64" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2.2">
+      ORG // GITHUB.COM/VRCHAT-STUDIO
+    </text>
+
+    <text x="62" y="124" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-0.8">
+      VRChat-Studio
+    </text>
+
+    <rect x="64" y="140" width="380" height="2" rx="1" fill="url(#accentLine)"/>
+
+    <text x="64" y="172" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="400">
+      VRChat Tooling · Shader Engineering · Media Infrastructure
+    </text>
+
+    <!-- Minimal tech pills -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500">
+      <rect x="64" y="196" width="66" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="97" y="213" fill="#e6edf3" text-anchor="middle">Rust</text>
+
+      <rect x="140" y="196" width="96" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="188" y="213" fill="#e6edf3" text-anchor="middle">C# / .NET</text>
+
+      <rect x="246" y="196" width="124" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="308" y="213" fill="#e6edf3" text-anchor="middle">HLSL / SPIR-V</text>
+
+      <rect x="380" y="196" width="126" height="26" rx="6" fill="#161b22" stroke="#30363d"/>
+      <text x="443" y="213" fill="#e6edf3" text-anchor="middle">Unity / VRChat</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="14" stroke="#30363d" stroke-width="1"/>
+</svg>
