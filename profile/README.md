@@ -33,6 +33,20 @@
 
 ---
 
+### 内部项目 · Closed-Source Projects
+
+> 以下项目目前为组织内部私有项目，**暂时不会开源**，此处仅提供高层功能概览，不公开具体实现与技术细节。
+> *The following projects are currently private and **not planned for open-source release for now**. Only high-level capabilities are outlined below, without implementation or technical details.*
+
+| 项目 · Project | 状态 · Status | 功能概览 · Capabilities |
+| :--- | :---: | :--- |
+| **`VRCRipper`** | ![Closed Source](https://img.shields.io/badge/%E6%9A%82%E4%B8%8D%E5%BC%80%E6%BA%90-Closed--Source-6e7681?style=flat-square) | 一站式 VRChat 资源解析、导出与批处理工作台，整合多类分析流程，提供统一交互与任务管理体验。<br/>*All-in-one VRChat asset inspection, export, and batch-processing workspace unifying multiple workflows under a single interactive experience.* |
+| **`KWZE.UdonDecompiler`** | ![Closed Source](https://img.shields.io/badge/%E6%9A%82%E4%B8%8D%E5%BC%80%E6%BA%90-Closed--Source-6e7681?style=flat-square) | VRChat 世界 Udon 逻辑分析与可读化还原工具，用于将编译后的世界逻辑还原为便于阅读与排查的形式。<br/>*VRChat world Udon logic analysis and readable recovery tool for inspecting and understanding compiled world behavior.* |
+| **`DecryptTools`** | ![Closed Source](https://img.shields.io/badge/%E6%9A%82%E4%B8%8D%E5%BC%80%E6%BA%90-Closed--Source-6e7681?style=flat-square) | VRChat Avatar 资产检查、整理与修复工具集，提供异常结构排查、资源整理与自动化校验功能。<br/>*VRChat Avatar asset inspection, organization, and repair suite providing structure diagnostics, cleanup, and automated verification.* |
+| **`vrc-music-tv-prefab`** | ![Closed Source](https://img.shields.io/badge/%E6%9A%82%E4%B8%8D%E5%BC%80%E6%BA%90-Closed--Source-6e7681?style=flat-square) | VRChat 世界音乐与视频播放预制件，配合 `biliurl` 提供点歌、播放控制与歌词展示等世界内视听体验。<br/>*VRChat world music & video player prefab pairing with `biliurl` for in-world playback control, song queuing, and lyrics display.* |
+
+---
+
 ### 技术方向 · Focus Areas
 
 - **媒体与流媒体网关 · Media & Streaming Infrastructure**
